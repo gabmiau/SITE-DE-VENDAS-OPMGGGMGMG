@@ -1,0 +1,210 @@
+.produtos {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+#produto_1 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#produto_2 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#produto_3 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#produto_4 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#produto_5 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#produto_6 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.imagenss img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+h3 {
+    font-size: 18px;
+    color: #333;
+    margin: 12px 0 8px;
+}
+
+p {
+    color: #555;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.button {
+    display: inline-block;
+    background-color: #007BFF;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #00b351;
+}
+
+.main-header {
+    background-image: url('a.jpg');
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgb(4, 105, 0);
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    margin-bottom: 0;
+}
+
+.main-header h1 {
+    font-size: 3.5em;
+    margin: 0;
+    padding: 10px 20px;
+    background-color: rgba(255, 0, 0, 0.233);
+    border-radius: 8px;
+}
+
+.header-content {
+    font-family: Bangers;
+    font-style: italic;
+    font-size: 75%;
+    color: #12c279;
+}
+
+.barra-navegacao {
+    width: 100%;
+    background-color: #333;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+.barra-navegacao ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.barra-navegacao a {
+    display: block; /* Faz o link ocupar todo o espaço do botão */
+    padding: 15px 25px; /* Espaçamento interno (altura e largura do botão) */
+    color: white; /* Cor do texto */
+    text-decoration: none; /* Remove o sublinhado */
+    font-weight: bold;
+    transition: background-color 0.3s; /* Efeito suave ao passar o mouse */
+}
+
+.barra-navegacao a:hover {
+    background-color: #555; /* Muda a cor de fundo ao passar o mouse */
+}
+
+/* Contêiner principal do rodapé */
+.main-footer {
+    text-align: center; /* Centraliza todo o texto */
+    padding: 30px 20px; /* Espaçamento interno (30px em cima/baixo, 20px nos lados) */
+    margin-top: 50px; /* Margem para separar do conteúdo acima */
+    background-color: #f8f8f8; /* Uma cor de fundo bem clara */
+    border-top: 1px solid #e7e7e7; /* Uma linha sutil no topo */
+}
+
+/* A lista de links da navegação do rodapé */
+.footer-nav ul {
+    list-style: none; /* Remove as bolinhas */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Alinha os itens lado a lado */
+    justify-content: center; /* Centraliza os links */
+    flex-wrap: wrap; /* Permite que os links quebrem a linha em telas pequenas */
+    margin-bottom: 20px; /* Espaço entre os links e o texto de copyright */
+}
+
+/* Os links do rodapé */
+.footer-nav a {
+    margin: 0 15px; /* Espaçamento entre os links */
+    color: #555; /* Cor do texto (cinza escuro) */
+    text-decoration: none; /* Remove o sublinhado */
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+.footer-info small {
+    font-size: 12px;
+    color: #777;
+}
